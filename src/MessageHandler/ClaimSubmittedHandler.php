@@ -16,6 +16,6 @@ final class ClaimSubmittedHandler
 {
     public function __invoke(ClaimSubmittedMessage $claimSubmittedMessage): void
     {
-        // TODO: Load claim, update status, dispatch ValidateClaimMessage
+        // TODO: Fix this.
     }
 }
